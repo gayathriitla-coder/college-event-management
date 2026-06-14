@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>College Event Management System</h1>
+    </header>
+
+    <div class="container">
+
+        <h2>Upcoming Events</h2>
+
+        <div class="event">
+            <h3>Technical Fest</h3>
+            <p>Date: 20 June 2026</p>
+            <button onclick="registerEvent('Technical Fest')">Register</button>
+        </div>
+
+        <div class="event">
+            <h3>Coding Competition</h3>
+            <p>Date: 25 June 2026</p>
+            <button onclick="registerEvent('Coding Competition')">Register</button>
+        </div>
+
+        <div class="event">
+            <h3>Cultural Fest</h3>
+            <p>Date: 30 June 2026</p>
+            <button onclick="registerEvent('Cultural Fest')">Register</button>
+        </div>
+
+        <div id="registrationForm" class="hidden">
+            <h2>Event Registration</h2>
+
+            <input type="text" id="studentName" placeholder="Enter Your Name">
+
+            <input type="email" id="studentEmail" placeholder="Enter Your Email">
+
+            <input type="text" id="selectedEvent" readonly>
+
+            <button onclick="submitRegistration()">Submit</button>
+        </div>
+
+        <div id="message"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
